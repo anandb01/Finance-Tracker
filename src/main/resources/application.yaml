@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: Finance-Tracker
+  datasource:
+    url: jdbc:postgresql://localhost:5432/financetracker
+    username: root
+    password: root
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
